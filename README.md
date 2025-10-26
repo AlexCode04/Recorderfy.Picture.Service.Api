@@ -1,0 +1,1 @@
+# Recorderfy.Picture.Service.Api
