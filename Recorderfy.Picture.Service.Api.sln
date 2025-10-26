@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Recorderfy.Picture.Service.Api", "Recorderfy.Picture.Service.Api\Recorderfy.Picture.Service.Api.csproj", "{7D226FCE-3B82-4EE9-93B0-FBC4228AE0A3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Recorderfy.Service.Picture.Model", "Recorderfy.Service.Picture.Model\Recorderfy.Service.Picture.Model.csproj", "{B2C0ECF1-17B0-4A32-AC8F-C4725141362E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Recorderfy.Service.Picture.DAL", "Recorderfy.Service.Picture.DAL\Recorderfy.Service.Picture.DAL.csproj", "{5A1F889D-9104-44BD-B8D3-4480F4342A86}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Recorderfy.Service.Picture.BILL", "Recorderfy.Service.Picture.BILL\Recorderfy.Service.Picture.BILL.csproj", "{F7CE8309-39CC-4B41-950C-C75109A9A34A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Recorderfy.Service.Picture.Test", "Recorderfy.Service.Picture.Test\Recorderfy.Service.Picture.Test.csproj", "{FD1BD7C8-FF3B-4641-A165-DC21BF672CAF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7D226FCE-3B82-4EE9-93B0-FBC4228AE0A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D226FCE-3B82-4EE9-93B0-FBC4228AE0A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D226FCE-3B82-4EE9-93B0-FBC4228AE0A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D226FCE-3B82-4EE9-93B0-FBC4228AE0A3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2C0ECF1-17B0-4A32-AC8F-C4725141362E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2C0ECF1-17B0-4A32-AC8F-C4725141362E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2C0ECF1-17B0-4A32-AC8F-C4725141362E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2C0ECF1-17B0-4A32-AC8F-C4725141362E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A1F889D-9104-44BD-B8D3-4480F4342A86}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A1F889D-9104-44BD-B8D3-4480F4342A86}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A1F889D-9104-44BD-B8D3-4480F4342A86}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A1F889D-9104-44BD-B8D3-4480F4342A86}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F7CE8309-39CC-4B41-950C-C75109A9A34A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7CE8309-39CC-4B41-950C-C75109A9A34A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7CE8309-39CC-4B41-950C-C75109A9A34A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7CE8309-39CC-4B41-950C-C75109A9A34A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FD1BD7C8-FF3B-4641-A165-DC21BF672CAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD1BD7C8-FF3B-4641-A165-DC21BF672CAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD1BD7C8-FF3B-4641-A165-DC21BF672CAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD1BD7C8-FF3B-4641-A165-DC21BF672CAF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B7C6250D-7142-4103-9349-48A669637D65}
+	EndGlobalSection
+EndGlobal
